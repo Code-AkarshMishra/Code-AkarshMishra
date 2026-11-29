@@ -19,7 +19,7 @@ B.Tech CSE (2023–2027) at SRMU. Interested in software engineering, scalable w
 
 <a href="https://code-akarshmishra.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/code-akarshmishra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:akarshmishmra3145@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:akarshmishra3145@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/Code-AkarshMishra?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
 
 </td>
@@ -33,6 +33,15 @@ B.Tech CSE (2023–2027) at SRMU. Interested in software engineering, scalable w
 </div>
 
 ---
+
+## Developer Introduction
+
+<div align="center">
+  <video src="assets/code-akarsh.mp4" width="100%" controls muted playsinline>
+    Your browser does not support the video element.
+  </video>
+  <sub>Professional introduction — Akarsh Mishra</sub>
+</div>
 
 ## Engineering Profile
 
@@ -284,7 +293,7 @@ SHIP
 <a href="https://leetcode.com/u/code_akarshmishra/">LeetCode</a> ·
 <a href="https://www.hackerrank.com/CodeAkarshMishra">HackerRank</a> ·
 <a href="https://dev.to/codeakarshmishra">DEV Community</a> ·
-<a href="mailto:akarshmishmra3145@gmail.com">Email</a>
+<a href="mailto:akarshmishra3145@gmail.com">Email</a>
 
 <img src="assets/footer-banner.svg" width="100%" alt="Build thoughtfully. Ship consistently"/>
 
