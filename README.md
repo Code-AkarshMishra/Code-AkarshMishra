@@ -84,8 +84,8 @@
   <img width="100%" src="https://raw.githubusercontent.com/Code-AkarshMishra/Code-AkarshMishra/output/snake.svg" alt="Snake eating my contributions" />
 </picture>
  
-<a href="https://leetcode.com/u/code_akarshmishmra/"><img src="https://leetcard.jacoblin.cool/code_akarshmishmra?theme=dark&font=Fira%20Code" alt="LeetCode stats" /></a>
- 
+<!-- <a href="https://leetcode.com/u/code_akarshmishmra/"><img src="https://leetcard.jacoblin.cool/code_akarshmishmra?theme=dark&font=Fira%20Code" alt="LeetCode stats" /></a>
+  -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0f2027,100:2c5364" alt="" />
  
 **⚡ Build systems. Not just projects.**
